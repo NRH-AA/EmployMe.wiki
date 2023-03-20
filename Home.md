@@ -1,6 +1,6 @@
 Welcome to the EmployMe wiki!
 
-[Shema & Routes](https://github.com/NRH-AA/EmployMe/wiki/Database-Schema-&-Routes)
+[Database Shema & Routes](https://github.com/NRH-AA/EmployMe/wiki/Database-Schema-&-Routes)
 
 [Feature List](https://github.com/NRH-AA/EmployMe/wiki/Feature-List)
 
