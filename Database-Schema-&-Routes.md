@@ -42,7 +42,7 @@
 `GET /api/jobs`
   * Get all job listings (or filtered results)
 
-`POST /api/jobs`
+`POST /api/companies/<id>/jobs`
   * Create a job listing
 
 `PUT /api/jobs/<id>`
