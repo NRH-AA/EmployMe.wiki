@@ -9,8 +9,10 @@ EmployMe, is a job listing and searching website. Users can create pages to show
 * Logged out users are directed to a splash page asking them to login again.
 
 ### Profiles
-* Employers can create a profile page presenting their company.
 * Job seekers can create a unique profile that makes them stand out to potential employers.
+
+### Company Page
+* Employers can create a company page showing information, job listings, and contact information.
 
 ### Job Listings
 * Employers can post multiple job listings for their company.
