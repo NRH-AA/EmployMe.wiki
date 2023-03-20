@@ -42,3 +42,6 @@ EmployMe, is a job listing and searching website. Users can create pages to show
 ### Feedback
 * Users will be able to post feed back on companies.
 
+### Search
+* Job seekers will be able to search job titles, company names, location, hours, and wages
+* Employers will be able to search for job seekers by skill, title, availability, and location
