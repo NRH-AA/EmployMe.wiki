@@ -40,22 +40,22 @@
   * When I am logged in as an employer I can see a list of candidates that qualify best for what I am looking for.
   * When I am logged in as a job seeker I see jobs that are relevant to what I am looking for.
 
-### Creating Job Postings
+### Creating Job Listings
 * As a logged in employer I should be able to create a job listing
   * I should be able to list qualifications, education, location, and wages are required for the job.
   * After posting a new job I should be taken to the job listing with a list of potential candidates.
 
-### Viewing Job Postings
+### Viewing Job Listings
 * As a logged in or logged out user I should be able to see any information posted about the job listing.
 * As a job seeker I should see a list of which of my qualifications match the job requirements of the post.
 
-### Updating a Job Posting
+### Updating a Job Listings
 * As a logged in employer I should be able to edit my job listing.
   * When editing the job listing the data should be prepopulated with the current data.
   * I should be able to see the updated page after submitting the update.
 
-### Deleting a Job Posting
-* As a logged in employer I should be able to delete my job postings by clicking a delete button associated to the listing.
+### Deleting a Job Listings
+* As a logged in employer I should be able to delete my job listings by clicking a delete button associated to the listing.
   * There should be a delete button on the listing front-page, in my profile, and on the job listing page itself.
 
 ### Viewing User Profiles
