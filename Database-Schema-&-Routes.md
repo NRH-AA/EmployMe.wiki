@@ -1,0 +1,55 @@
+![image](https://user-images.githubusercontent.com/26754137/226451946-2bc525f3-7510-41c7-aa30-ab1f07d28109.png)
+
+
+# Backend Routes
+### Users
+`GET /api/users`
+  * Return a list of all users.
+
+`GET /api/users/<userId>`
+  * Returns data of a specific user.
+
+### Sessions
+`GET /api/auth`
+  * Returns the information of the logged in user
+
+`POST /api/auth/signup`
+  * Signs a new user up
+
+`POST /api/auth/login`
+  * Logs a user in
+
+`DELETE /api/auth`
+  * Logs user out
+
+### Companies
+`GET /api/companies`
+  * Gets a list of all companies and their information
+
+`GET /api/companies/<id>` 
+  * Gets information about a specific company
+
+`POST /api/companies` 
+  * Creates a new company
+
+`PUT /api/companies/<id>` 
+  * Updates a company
+
+`DELETE /api/companies/<id>` 
+  * Deletes a company
+
+### Posts
+`GET /api/posts`
+  * Gets a list of all posts
+
+`GET /api/posts/<id>`
+  * Gets information about a specific post
+
+`POST /api/posts`
+  * Creates a new post
+
+`PUT /api/posts/<id>`
+  * Updates a post
+
+`DELETE /api/posts/<id>`
+  * Deletes a post
