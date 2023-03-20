@@ -2,14 +2,14 @@
 
 
 # Backend Routes
-### Users
+## Users
 `GET /api/users`
   * Return a list of all users.
 
 `GET /api/users/<userId>`
   * Returns data of a specific user.
 
-### Sessions
+## Sessions
 `GET /api/auth`
   * Returns the information of the logged in user
 
@@ -22,7 +22,7 @@
 `DELETE /api/auth`
   * Logs user out
 
-### Companies
+## Companies
 `GET /api/companies`
   * Gets a list of all companies and their information
 
@@ -38,7 +38,7 @@
 `DELETE /api/companies/<id>` 
   * Deletes a company
 
-### Job Listings
+## Job Listings
 `GET /api/jobs`
   * Get all job listings (or filtered results)
 
@@ -51,7 +51,7 @@
 `DELETE /api/jobs/<id>`
   * Delete a job listing
 
-### Posts
+## Posts
 `GET /api/posts`
   * Gets a list of all posts
 
