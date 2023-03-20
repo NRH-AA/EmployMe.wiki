@@ -38,6 +38,19 @@
 `DELETE /api/companies/<id>` 
   * Deletes a company
 
+### Job Listings
+`GET /api/jobs`
+  * Get all job listings (or filtered results)
+
+`POST /api/jobs`
+  * Create a job listing
+
+`PUT /api/jobs/<id>`
+  * Edit a job listing
+
+`DELETE /api/jobs/<id>`
+  * Delete a job listing
+
 ### Posts
 `GET /api/posts`
   * Gets a list of all posts
