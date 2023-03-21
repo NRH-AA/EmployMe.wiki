@@ -117,7 +117,14 @@
   * I should be able to click a button 'Delete' that will permanently delete the post.
   * I should be redirected to my user profile with the post deleted.
 
-### Images
+## Images
+### Creating Images
 * As a logged in user I should be able to add images.
   * As a logged in job seeker I can add images to my profile, and posts.
   * As a logged in employer I can add images to my company profile, and job listings.
+
+### Updating Images
+* As a logged in user I should be able to update the images I have added.
+
+### Deleting Images
+* As a logged in user I should be able to delete images I have added.
