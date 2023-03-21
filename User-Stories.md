@@ -40,30 +40,11 @@
   * When I am logged in as an employer I can see a list of candidates that qualify best for what I am looking for.
   * When I am logged in as a job seeker I see jobs that are relevant to what I am looking for.
 
-## Job Listings
-### Creating Job Listings
-* As a logged in employer I should be able to create a job listing
-  * I should be able to list qualifications, education, location, and wages are required for the job.
-  * After posting a new job I should be taken to the job listing with a list of potential candidates.
-
-### Viewing Job Listings
-* As a logged in or logged out user I should be able to see any information posted about the job listing.
-* As a job seeker I should see a list of which of my qualifications match the job requirements of the post.
-
-### Updating a Job Listings
-* As a logged in employer I should be able to edit my job listing.
-  * When editing the job listing the data should be prepopulated with the current data.
-  * I should be able to see the updated page after submitting the update.
-
-### Deleting a Job Listings
-* As a logged in employer I should be able to delete my job listings by clicking a delete button associated to the listing.
-  * There should be a delete button on the listing front-page, in my profile, and on the job listing page itself.
-
 ## User Profiles
 ### Viewing User Profiles
 * As a logged in or logged out user I should be able to see public information about the user I am viewing.
   * As a logged in employer I should be able to see a list of skills, work, education and other posted information about the job seeker.
-* As a logged in employer my user profile should have specific features for presenting my company
+* As a logged in employer my user profile should have specific features for presenting my company.
 
 ### Updating a User Profile
 * As a logged in job seeker I should be able to update my user profile.
@@ -90,12 +71,31 @@
 ### Updating a Company Profile
 * As a logged in employer I should be able to update my company information and job listings.
   * I can click a "Update" button that will show me a form prepopulated with the original data.
-  * I should be redirected to my company page with the updated information
+  * I should be redirected to my company page with the updated information.
 
 ### Deleting a Company Profile
 * As a logged in employer I should be able to delete my company profile.
   * All job listings associated should also be removed.
   * I should be able to recover the profile incase I deleted it by mistake.
+
+## Job Listings
+### Creating Job Listings
+* As a logged in employer I should be able to create a job listing.
+  * I should be able to list qualifications, education, location, and wages are required for the job.
+  * After posting a new job I should be taken to the job listing with a list of potential candidates.
+
+### Viewing Job Listings
+* As a logged in or logged out user I should be able to see any information posted about the job listing.
+* As a job seeker I should see a list of which of my qualifications match the job requirements of the post.
+
+### Updating a Job Listings
+* As a logged in employer I should be able to edit my job listing.
+  * When editing the job listing the data should be prepopulated with the current data.
+  * I should be able to see the updated page after submitting the update.
+
+### Deleting a Job Listings
+* As a logged in employer I should be able to delete my job listings by clicking a delete button associated to the listing.
+  * There should be a delete button on the listing front-page, in my profile, and on the job listing page itself.
 
 ## Posts
 ### Creating Posts
@@ -103,7 +103,7 @@
   * I should be able to include a title, images, and additional text.
 
 ### Viewing Posts
-* As a logged in or logged out user I should be able to view posts
+* As a logged in or logged out user I should be able to view posts.
   * I should be able to view my own posts on my profile or other users posts on theirs.
   * I should be able to see company posts on their profile.
 
@@ -116,3 +116,8 @@
 * As a logged in user I should be able to delete my own posts.
   * I should be able to click a button 'Delete' that will permanently delete the post.
   * I should be redirected to my user profile with the post deleted.
+
+### Images
+* As a logged in user I should be able to add images.
+  * As a logged in job seeker I can add images to my profile, and posts.
+  * As a logged in employer I can add images to my company profile, and job listings.
