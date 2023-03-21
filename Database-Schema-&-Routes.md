@@ -58,7 +58,7 @@
 `GET /api/posts/<id>`
   * Gets information about a specific post
 
-`POST /api/posts`
+`POST /api/users/<id>/posts`
   * Creates a new post
 
 `PUT /api/posts/<id>`
