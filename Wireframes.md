@@ -11,7 +11,7 @@
 ![Login-Signup](https://user-images.githubusercontent.com/26754137/226471784-670ae864-6ff0-4326-943e-828e8cbf6063.png)
 
 ## Feed
-![Feed](https://user-images.githubusercontent.com/26754137/226690630-8e6cdf1b-a6c0-4480-af8d-be5062569012.png)
+![Feed](https://user-images.githubusercontent.com/26754137/226691976-6302de1e-8928-4fac-9408-3df9e3a26b0f.png)
 
 ## User Profile
 ![ProfilePage](https://user-images.githubusercontent.com/26754137/226690689-457ab553-337d-44bb-be1d-d3c0501477e6.png)
